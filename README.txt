@@ -23,4 +23,3 @@ Sidebar pages, register/login/logout, create SOS, accept rescue, update rescue s
 create squad, request to join, accept/reject applicant, create mission, join mission,
 update mission status, complete mission with report, Titan report, chat message,
 notifications, history, admin (Levi_A) suspend user / remove rescue, refresh persistence.
-sda
